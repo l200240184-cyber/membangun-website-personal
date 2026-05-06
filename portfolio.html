@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portofolio proyek Yoga Putra Aditama — koleksi karya web development, UI/UX design, dan aplikasi yang telah dibangun.">
+  <title>Portofolio — Yoga Putra Aditama</title>
+      <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAA1UlEQVR4nGNkQAInVtb9Z6ADsAhvYoSxGelpMTaHMA2ExciAcaB8DwN4Q8A1pZ8qluAzB6cDYJoodQQhc7A6gFo+J8ZcrA7YPaeQKg5C14duLk4HEGMYtdTjdAA21xJrKDZ12MzD6wB8mkgF+MwhGAWkpgdi4p0kBxBjCSFxih1AblQQo4/oECAUFaQGPckOwAaoUVqSXBkRYxkpUUZyCBAynNT0QlYU4LKEnMQ64A0Ssh2A7ltys+rQDYFRB4w6YNg4YOA7JsgdRXqDwdE3ROYMRPccAB6bVQkS6fDNAAAAAElFTkSuQmCC">
+</head>
+<body>
+
+  
+  <header>
+    <div class="container">
+      <a href="index.html" class="logo">Y<span>.</span>Aditama</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav id="mainNav">
+        <a href="index.html" data-icon="home"><i class="fa-solid fa-house" aria-hidden="true"></i> Beranda</a>
+        <a href="portfolio.html" class="active" data-icon="portfolio"><i class="fa-solid fa-briefcase" aria-hidden="true"></i> Portofolio</a>
+        <a href="contact.html" class="nav-cta" data-icon="contact"><i class="fa-solid fa-phone" aria-hidden="true"></i> Hubungi Saya</a>
+      </nav>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark/light mode">
+        <i class="fa-solid fa-sun" id="themeIcon"></i>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    
+    <div class="page-hero">
+      <div class="container">
+        <span class="section-label">Karya Saya</span>
+        <h1 class="page-hero-title">Portofolio</h1>
+        <p class="page-hero-desc">Kumpulan proyek yang telah saya kerjakan — dari web app, landing page, hingga eksperimen desain yang menarik.</p>
+      </div>
+    </div>
+
+    
+    <section>
+      <div class="container">
+
+        <div class="filter-bar" role="group" aria-label="Filter kategori proyek">
+          <button class="filter-btn active">Semua</button>
+          <button class="filter-btn">Web App</button>
+          <button class="filter-btn">Landing Page</button>
+          <button class="filter-btn">UI/UX</button>
+          <button class="filter-btn">Open Source</button>
+        </div>
+
+        <div class="portfolio-grid">
+
+          <!-- E-Commerce -->
+          <article class="portfolio-card">
+            <div class="portfolio-thumb">
+              <img src="Ekomer.jpg" alt="Ilustrasi proyek E-Commerce Platform" class="portfolio-thumb-img">
+              <div class="portfolio-thumb-overlay">
+                <a href="#" class="overlay-link" aria-label="Lihat demo E-Commerce Platform">Lihat Demo</a>
+              </div>
+            </div>
+            <div class="portfolio-body">
+              <div class="portfolio-meta">
+                <span class="project-category">Web App</span>
+                <span class="portfolio-year">2024</span>
+              </div>
+              <h2 class="portfolio-title">E-Commerce Platform</h2>
+              <p class="portfolio-desc">Platform toko online lengkap dengan autentikasi pengguna, keranjang belanja, sistem pembayaran sederhana, dan panel admin untuk manajemen produk.</p>
+              <div class="project-tags">
+                <span class="project-tag">React</span>
+                <span class="project-tag">Node.js</span>
+                <span class="project-tag">MongoDB</span>
+                <span class="project-tag">Express</span>
+              </div>
+            </div>
+          </article>
+
+          <!--  Analytics Dashboard -->
+          <article class="portfolio-card">
+            <div class="portfolio-thumb">
+              <img src="Analisis.jpg" alt="Ilustrasi proyek Analytics Dashboard" class="portfolio-thumb-img">
+              <div class="portfolio-thumb-overlay">
+                <a href="#" class="overlay-link" aria-label="Lihat demo Analytics Dashboard">Lihat Demo</a>
+              </div>
+            </div>
+            <div class="portfolio-body">
+              <div class="portfolio-meta">
+                <span class="project-category">Dashboard</span>
+                <span class="portfolio-year">2024</span>
+              </div>
+              <h2 class="portfolio-title">Analytics Dashboard</h2>
+              <p class="portfolio-desc">Dashboard visualisasi data penjualan real-time dengan berbagai jenis grafik interaktif, filter periode, dan ekspor laporan dalam format CSV.</p>
+              <div class="project-tags">
+                <span class="project-tag">JavaScript</span>
+                <span class="project-tag">Chart.js</span>
+                <span class="project-tag">REST API</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Task Manager -->
+          <article class="portfolio-card">
+            <div class="portfolio-thumb">
+              <img src="Task.jpg" alt="Ilustrasi proyek Task Manager App" class="portfolio-thumb-img">
+              <div class="portfolio-thumb-overlay">
+                <a href="#" class="overlay-link" aria-label="Lihat demo Task Manager App">Lihat Demo</a>
+              </div>
+            </div>
+            <div class="portfolio-body">
+              <div class="portfolio-meta">
+                <span class="project-category">Mobile-First</span>
+                <span class="portfolio-year">2023</span>
+              </div>
+              <h2 class="portfolio-title">Task Manager App</h2>
+              <p class="portfolio-desc">Aplikasi to-do list modern dengan drag-and-drop, label berwarna, deadline reminder, dan tema gelap/terang. Data tersimpan di localStorage.</p>
+              <div class="project-tags">
+                <span class="project-tag">HTML</span>
+                <span class="project-tag">CSS</span>
+                <span class="project-tag">Vanilla JS</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="portfolio-card">
+            <div class="portfolio-thumb thumb-cafe">
+              <span class="thumb-emoji" aria-hidden="true">🌿</span>
+              <div class="portfolio-thumb-overlay">
+                <a href="#" class="overlay-link" aria-label="Lihat demo Landing Page Cafe">Lihat Demo</a>
+              </div>
+            </div>
+            <div class="portfolio-body">
+              <div class="portfolio-meta">
+                <span class="project-category">Landing Page</span>
+                <span class="portfolio-year">2023</span>
+              </div>
+              <h2 class="portfolio-title">Landing Page Cafe Lokal</h2>
+              <p class="portfolio-desc">Website profil kafe dengan animasi scroll halus, galeri menu responsif, dan formulir reservasi. Dioptimalkan untuk performa tinggi.</p>
+              <div class="project-tags">
+                <span class="project-tag">HTML</span>
+                <span class="project-tag">CSS</span>
+                <span class="project-tag">JavaScript</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="portfolio-card">
+            <div class="portfolio-thumb thumb-chatbot">
+              <span class="thumb-emoji" aria-hidden="true">🤖</span>
+              <div class="portfolio-thumb-overlay">
+                <a href="#" class="overlay-link" aria-label="Lihat demo Chatbot Interface">Lihat Demo</a>
+              </div>
+            </div>
+            <div class="portfolio-body">
+              <div class="portfolio-meta">
+                <span class="project-category">UI/UX</span>
+                <span class="portfolio-year">2024</span>
+              </div>
+              <h2 class="portfolio-title">Chatbot Interface UI</h2>
+              <p class="portfolio-desc">Desain antarmuka chatbot modern dengan bubble chat, typing indicator, quick reply, dan riwayat percakapan.</p>
+              <div class="project-tags">
+                <span class="project-tag">Figma</span>
+                <span class="project-tag">React</span>
+                <span class="project-tag">CSS Animations</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="portfolio-card">
+            <div class="portfolio-thumb thumb-library">
+              <span class="thumb-emoji" aria-hidden="true">📚</span>
+              <div class="portfolio-thumb-overlay">
+                <a href="#" class="overlay-link" aria-label="Lihat demo Sistem Perpustakaan">Lihat Demo</a>
+              </div>
+            </div>
+            <div class="portfolio-body">
+              <div class="portfolio-meta">
+                <span class="project-category">Open Source</span>
+                <span class="portfolio-year">2023</span>
+              </div>
+              <h2 class="portfolio-title">Sistem Informasi Perpustakaan</h2>
+              <p class="portfolio-desc">Sistem manajemen perpustakaan berbasis web untuk pencatatan buku, anggota, peminjaman, pengembalian, dan laporan bulanan.</p>
+              <div class="project-tags">
+                <span class="project-tag">PHP</span>
+                <span class="project-tag">MySQL</span>
+                <span class="project-tag">Bootstrap</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  
+  <footer>
+    <div class="container">
+      <div class="footer-left">
+        <p class="footer-logo">Y<span>.</span>Aditama</p>
+        <p>© 2026 Yoga Putra Aditama. All rights reserved.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="index.html">Beranda</a>
+        <a href="portfolio.html">Portofolio</a>
+        <a href="contact.html">Kontak</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    
+    const toggle = document.getElementById('menuToggle');
+    const nav = document.getElementById('mainNav');
+
+    function openNav() {
+      nav.classList.add('open');
+      toggle.setAttribute('aria-expanded', 'true');
+      document.body.style.overflow = 'hidden';
+      const s = toggle.querySelectorAll('span');
+      s[0].style.transform = 'translateY(6.5px) rotate(45deg)';
+      s[1].style.opacity = '0';
+      s[2].style.transform = 'translateY(-6.5px) rotate(-45deg)';
+    }
+    function closeNav() {
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded', 'false');
+      document.body.style.overflow = '';
+      const s = toggle.querySelectorAll('span');
+      s[0].style.transform = '';
+      s[1].style.opacity = '';
+      s[2].style.transform = '';
+    }
+
+    toggle.addEventListener('click', () => {
+      nav.classList.contains('open') ? closeNav() : openNav();
+    });
+    nav.querySelectorAll('a').forEach(link => link.addEventListener('click', closeNav));
+
+    
+    const themeToggle = document.getElementById('themeToggle');
+    const themeIcon   = document.getElementById('themeIcon');
+    const savedTheme  = localStorage.getItem('theme') || 'dark';
+
+    if (savedTheme === 'light') {
+      document.body.classList.add('light');
+      themeIcon.className = 'fa-solid fa-moon';
+    }
+
+    themeToggle.addEventListener('click', () => {
+      const isLight = document.body.classList.toggle('light');
+      themeIcon.className = isLight ? 'fa-solid fa-moon' : 'fa-solid fa-sun';
+      localStorage.setItem('theme', isLight ? 'light' : 'dark');
+    });
+
+    
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+      });
+    });
+  </script>
+
+</body>
+</html>
